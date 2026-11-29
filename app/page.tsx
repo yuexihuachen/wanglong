@@ -66,13 +66,10 @@ export default async function Page() {
                   最新文章
                 </h2>
               </div>
-              <Link
-                href="/archive"
-                className="mono-meta hidden items-center gap-2 text-[var(--accent)] sm:flex"
-              >
+              <div className="mono-meta hidden items-center gap-2 text-[var(--accent)] sm:flex">
                 全部归档
                 <span aria-hidden="true">↗</span>
-              </Link>
+              </div>
             </div>
             <div className="mt-8">
               {posts.slice(0, MAX_DISPLAY).map((post, index) => (
@@ -101,7 +98,7 @@ export default async function Page() {
               ))}
             </div>
             <Link
-              href="/archive"
+              href="/blog"
               className="mt-8 inline-flex items-center gap-2 text-sm font-medium text-[var(--accent)]"
             >
               浏览全部文章
