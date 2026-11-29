@@ -79,8 +79,6 @@ export default function ListLayoutWithTags({
 
   const displayPosts = initialDisplayPosts.length > 0 ? initialDisplayPosts : posts
 
-  console.log(decodeURI(pathname.split('/tags/')[1]))
-
   return (
     <div className="page-enter mx-auto w-full max-w-5xl px-5 py-12 lg:px-8 lg:py-16">
       <header className="hairline border-b pb-8">
