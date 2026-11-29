@@ -25,15 +25,14 @@ export default function PostMinimal({ content, next, prev, children }: LayoutPro
   return (
     <SectionContainer>
       <ScrollTopAndComment />
-      <article>
+      <article className="page-enter mx-auto w-full max-w-5xl px-5 py-10 lg:px-0 lg:py-14">
         <div>
           <div className="space-y-1 pb-10 text-center dark:border-gray-700">
             <div className="w-full">
-              <Bleed>
+              {/* <Bleed> */}
                 <div className="relative aspect-2/1 w-full">
                   <Image src={displayImage} alt={title} fill className="object-cover" />
                 </div>
-              </Bleed>
             </div>
             <div className="relative pt-10">
               <PageTitle>{title}</PageTitle>
