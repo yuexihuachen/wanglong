@@ -114,7 +114,7 @@ export default async function Page() {
               <p className="mono-meta mb-4">常用标签</p>
               <div className="flex flex-wrap gap-2">
                 {sortedTags.map((name, index) => (
-                  <Link href={name} key={index} className={`chip`}>
+                  <Link href={`/tags/${name}`} key={index} className={`chip`}>
                     <span className="tag-dot" aria-hidden="true" />
                     {name}
                   </Link>
