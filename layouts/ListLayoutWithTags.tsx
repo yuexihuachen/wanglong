@@ -1,9 +1,10 @@
 'use client'
 
 import { usePathname } from 'next/navigation'
+import { allBlogs } from 'contentlayer/generated'
 import { slug } from 'github-slugger'
 import { formatDate } from 'pliny/utils/formatDate'
-import { CoreContent } from 'pliny/utils/contentlayer'
+import { CoreContent,allCoreContent, sortPosts } from 'pliny/utils/contentlayer'
 import type { Blog } from 'contentlayer/generated'
 import Link from '@/components/Link'
 import Tag from '@/components/Tag'
@@ -79,6 +80,9 @@ export default function ListLayoutWithTags({
 
   const displayPosts = initialDisplayPosts.length > 0 ? initialDisplayPosts : posts
 
+  const sortedPosts = sortPosts(allBlogs)
+  const totalPosts = allCoreContent(sortedPosts)
+
   return (
     <div className="page-enter mx-auto w-full max-w-5xl px-5 py-12 lg:px-8 lg:py-16">
       <header className="hairline border-b pb-8">
@@ -101,7 +105,7 @@ export default function ListLayoutWithTags({
           >
             <span className="tag-dot" aria-hidden="true" />
             所有文章
-            <span className="opacity-60">{posts.length}</span>
+            <span className="opacity-60">{totalPosts.length}</span>
           </Link>
           {sortedTags.map((name, index) => (
             <Link
