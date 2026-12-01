@@ -2,7 +2,7 @@
 const siteMetadata = {
   title: 'Wang Long.  All rights reserved.',
   author: 'Wang Long',
-  headerTitle: '桃子博客',
+  headerTitle: '桃树博客',
   description: '记录个人对技术的理解和开发过程中遇到的问题，欢迎了解更多。',
   language: 'zh-cn',
   theme: 'system', // system, dark or light
@@ -89,8 +89,8 @@ const siteMetadata = {
     kbarConfig: {
       searchDocumentsPath: `${process.env.BASE_PATH || ''}/search.json`, // path to load documents to search
       defaultActions: {
-          keywords: "桃子",
-          subtitle: "桃子"
+          keywords: "桃树",
+          subtitle: "桃树"
       }
     },
     // provider: 'algolia',

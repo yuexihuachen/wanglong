@@ -44,7 +44,7 @@ export default function AuthorLayout({ children, content }: Props) {
 
         <aside className="soft-panel hairline self-start rounded-lg p-6 lg:mt-8">
           <h2 className="serif-display mt-5 text-2xl font-extrabold text-[var(--ink)]">
-            桃子
+            桃树
           </h2>
           <p className="mt-1 text-sm text-[var(--muted)]">学不可以已</p>
           <dl className="hairline mt-5 grid gap-3 border-t pt-4 text-sm">
