@@ -29,10 +29,10 @@ export default {
       "gitEagerVcs": true
     }
   },
-  "url": "https://your-docusaurus-site.example.com",
-  "baseUrl": "/",
-  "organizationName": "facebook",
-  "projectName": "docusaurus",
+  "url": "https://github.com",
+  "baseUrl": "/yuexihuachen/",
+  "organizationName": "wanglong",
+  "projectName": "wanglong",
   "onBrokenLinks": "throw",
   "i18n": {
     "defaultLocale": "zh-Hans",

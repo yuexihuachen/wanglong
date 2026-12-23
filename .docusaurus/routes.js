@@ -3,155 +3,155 @@ import ComponentCreator from '@docusaurus/ComponentCreator';
 
 export default [
   {
-    path: '/blog',
-    component: ComponentCreator('/blog', 'e21'),
+    path: '/yuexihuachen/blog',
+    component: ComponentCreator('/yuexihuachen/blog', 'bd4'),
     exact: true
   },
   {
-    path: '/blog/archive',
-    component: ComponentCreator('/blog/archive', '182'),
+    path: '/yuexihuachen/blog/archive',
+    component: ComponentCreator('/yuexihuachen/blog/archive', '01a'),
     exact: true
   },
   {
-    path: '/blog/authors',
-    component: ComponentCreator('/blog/authors', '0b7'),
+    path: '/yuexihuachen/blog/authors',
+    component: ComponentCreator('/yuexihuachen/blog/authors', '183'),
     exact: true
   },
   {
-    path: '/blog/authors/all-sebastien-lorber-articles',
-    component: ComponentCreator('/blog/authors/all-sebastien-lorber-articles', 'ec3'),
+    path: '/yuexihuachen/blog/authors/all-sebastien-lorber-articles',
+    component: ComponentCreator('/yuexihuachen/blog/authors/all-sebastien-lorber-articles', 'ad0'),
     exact: true
   },
   {
-    path: '/blog/authors/yangshun',
-    component: ComponentCreator('/blog/authors/yangshun', 'b14'),
+    path: '/yuexihuachen/blog/authors/yangshun',
+    component: ComponentCreator('/yuexihuachen/blog/authors/yangshun', 'b62'),
     exact: true
   },
   {
-    path: '/blog/first-blog-post',
-    component: ComponentCreator('/blog/first-blog-post', '5c7'),
+    path: '/yuexihuachen/blog/first-blog-post',
+    component: ComponentCreator('/yuexihuachen/blog/first-blog-post', '4bc'),
     exact: true
   },
   {
-    path: '/blog/long-blog-post',
-    component: ComponentCreator('/blog/long-blog-post', '4f6'),
+    path: '/yuexihuachen/blog/long-blog-post',
+    component: ComponentCreator('/yuexihuachen/blog/long-blog-post', '583'),
     exact: true
   },
   {
-    path: '/blog/mdx-blog-post',
-    component: ComponentCreator('/blog/mdx-blog-post', 'e9f'),
+    path: '/yuexihuachen/blog/mdx-blog-post',
+    component: ComponentCreator('/yuexihuachen/blog/mdx-blog-post', 'e2d'),
     exact: true
   },
   {
-    path: '/blog/tags',
-    component: ComponentCreator('/blog/tags', '287'),
+    path: '/yuexihuachen/blog/tags',
+    component: ComponentCreator('/yuexihuachen/blog/tags', 'a5b'),
     exact: true
   },
   {
-    path: '/blog/tags/docusaurus',
-    component: ComponentCreator('/blog/tags/docusaurus', '096'),
+    path: '/yuexihuachen/blog/tags/docusaurus',
+    component: ComponentCreator('/yuexihuachen/blog/tags/docusaurus', '564'),
     exact: true
   },
   {
-    path: '/blog/tags/facebook',
-    component: ComponentCreator('/blog/tags/facebook', '394'),
+    path: '/yuexihuachen/blog/tags/facebook',
+    component: ComponentCreator('/yuexihuachen/blog/tags/facebook', 'f58'),
     exact: true
   },
   {
-    path: '/blog/tags/hello',
-    component: ComponentCreator('/blog/tags/hello', '731'),
+    path: '/yuexihuachen/blog/tags/hello',
+    component: ComponentCreator('/yuexihuachen/blog/tags/hello', 'b3c'),
     exact: true
   },
   {
-    path: '/blog/tags/hola',
-    component: ComponentCreator('/blog/tags/hola', '4fa'),
+    path: '/yuexihuachen/blog/tags/hola',
+    component: ComponentCreator('/yuexihuachen/blog/tags/hola', '84b'),
     exact: true
   },
   {
-    path: '/blog/welcome',
-    component: ComponentCreator('/blog/welcome', 'dfe'),
+    path: '/yuexihuachen/blog/welcome',
+    component: ComponentCreator('/yuexihuachen/blog/welcome', 'bdb'),
     exact: true
   },
   {
-    path: '/markdown-page',
-    component: ComponentCreator('/markdown-page', '53a'),
+    path: '/yuexihuachen/markdown-page',
+    component: ComponentCreator('/yuexihuachen/markdown-page', '9af'),
     exact: true
   },
   {
-    path: '/docs',
-    component: ComponentCreator('/docs', 'bf1'),
+    path: '/yuexihuachen/docs',
+    component: ComponentCreator('/yuexihuachen/docs', 'adc'),
     routes: [
       {
-        path: '/docs',
-        component: ComponentCreator('/docs', '61e'),
+        path: '/yuexihuachen/docs',
+        component: ComponentCreator('/yuexihuachen/docs', '9b5'),
         routes: [
           {
-            path: '/docs',
-            component: ComponentCreator('/docs', '776'),
+            path: '/yuexihuachen/docs',
+            component: ComponentCreator('/yuexihuachen/docs', 'eb9'),
             routes: [
               {
-                path: '/docs/category/tutorial---basics',
-                component: ComponentCreator('/docs/category/tutorial---basics', '20e'),
+                path: '/yuexihuachen/docs/category/tutorial---basics',
+                component: ComponentCreator('/yuexihuachen/docs/category/tutorial---basics', '021'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/category/tutorial---extras',
-                component: ComponentCreator('/docs/category/tutorial---extras', '9ad'),
+                path: '/yuexihuachen/docs/category/tutorial---extras',
+                component: ComponentCreator('/yuexihuachen/docs/category/tutorial---extras', '8d9'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/intro',
-                component: ComponentCreator('/docs/intro', '89a'),
+                path: '/yuexihuachen/docs/intro',
+                component: ComponentCreator('/yuexihuachen/docs/intro', '637'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/tutorial-basics/congratulations',
-                component: ComponentCreator('/docs/tutorial-basics/congratulations', '93d'),
+                path: '/yuexihuachen/docs/tutorial-basics/congratulations',
+                component: ComponentCreator('/yuexihuachen/docs/tutorial-basics/congratulations', 'f41'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/tutorial-basics/create-a-blog-post',
-                component: ComponentCreator('/docs/tutorial-basics/create-a-blog-post', 'c2a'),
+                path: '/yuexihuachen/docs/tutorial-basics/create-a-blog-post',
+                component: ComponentCreator('/yuexihuachen/docs/tutorial-basics/create-a-blog-post', '6bc'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/tutorial-basics/create-a-document',
-                component: ComponentCreator('/docs/tutorial-basics/create-a-document', '920'),
+                path: '/yuexihuachen/docs/tutorial-basics/create-a-document',
+                component: ComponentCreator('/yuexihuachen/docs/tutorial-basics/create-a-document', 'aed'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/tutorial-basics/create-a-page',
-                component: ComponentCreator('/docs/tutorial-basics/create-a-page', '539'),
+                path: '/yuexihuachen/docs/tutorial-basics/create-a-page',
+                component: ComponentCreator('/yuexihuachen/docs/tutorial-basics/create-a-page', '109'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/tutorial-basics/deploy-your-site',
-                component: ComponentCreator('/docs/tutorial-basics/deploy-your-site', 'feb'),
+                path: '/yuexihuachen/docs/tutorial-basics/deploy-your-site',
+                component: ComponentCreator('/yuexihuachen/docs/tutorial-basics/deploy-your-site', 'b92'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/tutorial-basics/markdown-features',
-                component: ComponentCreator('/docs/tutorial-basics/markdown-features', 'b05'),
+                path: '/yuexihuachen/docs/tutorial-basics/markdown-features',
+                component: ComponentCreator('/yuexihuachen/docs/tutorial-basics/markdown-features', '5e8'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/tutorial-extras/manage-docs-versions',
-                component: ComponentCreator('/docs/tutorial-extras/manage-docs-versions', '5a2'),
+                path: '/yuexihuachen/docs/tutorial-extras/manage-docs-versions',
+                component: ComponentCreator('/yuexihuachen/docs/tutorial-extras/manage-docs-versions', '828'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/tutorial-extras/translate-your-site',
-                component: ComponentCreator('/docs/tutorial-extras/translate-your-site', 'd21'),
+                path: '/yuexihuachen/docs/tutorial-extras/translate-your-site',
+                component: ComponentCreator('/yuexihuachen/docs/tutorial-extras/translate-your-site', '0f1'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               }
@@ -162,8 +162,8 @@ export default [
     ]
   },
   {
-    path: '/',
-    component: ComponentCreator('/', '2e1'),
+    path: '/yuexihuachen/',
+    component: ComponentCreator('/yuexihuachen/', 'f9e'),
     exact: true
   },
   {
