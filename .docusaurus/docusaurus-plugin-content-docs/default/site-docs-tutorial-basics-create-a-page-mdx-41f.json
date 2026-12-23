@@ -5,7 +5,7 @@
   "source": "@site/docs/tutorial-basics/create-a-page.mdx",
   "sourceDirName": "tutorial-basics",
   "slug": "/tutorial-basics/create-a-page",
-  "permalink": "/yuexihuachen/docs/tutorial-basics/create-a-page",
+  "permalink": "/docs/tutorial-basics/create-a-page",
   "draft": false,
   "unlisted": false,
   "tags": [],
@@ -17,10 +17,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Tutorial - Basics",
-    "permalink": "/yuexihuachen/docs/category/tutorial---basics"
+    "permalink": "/docs/category/tutorial---basics"
   },
   "next": {
     "title": "Create a Document",
-    "permalink": "/yuexihuachen/docs/tutorial-basics/create-a-document"
+    "permalink": "/docs/tutorial-basics/create-a-document"
   }
 }

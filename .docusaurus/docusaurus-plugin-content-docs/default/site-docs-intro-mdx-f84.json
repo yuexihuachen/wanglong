@@ -5,7 +5,7 @@
   "source": "@site/docs/intro.mdx",
   "sourceDirName": ".",
   "slug": "/intro",
-  "permalink": "/yuexihuachen/docs/intro",
+  "permalink": "/docs/intro",
   "draft": false,
   "unlisted": false,
   "tags": [],
@@ -17,6 +17,6 @@
   "sidebar": "tutorialSidebar",
   "next": {
     "title": "Tutorial - Basics",
-    "permalink": "/yuexihuachen/docs/category/tutorial---basics"
+    "permalink": "/docs/category/tutorial---basics"
   }
 }

@@ -30,7 +30,7 @@ export default {
     }
   },
   "url": "https://github.com",
-  "baseUrl": "/yuexihuachen/",
+  "baseUrl": "/",
   "organizationName": "wanglong",
   "projectName": "wanglong",
   "onBrokenLinks": "throw",

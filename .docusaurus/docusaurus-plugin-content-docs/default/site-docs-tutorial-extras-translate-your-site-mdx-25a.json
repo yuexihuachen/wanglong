@@ -5,7 +5,7 @@
   "source": "@site/docs/tutorial-extras/translate-your-site.mdx",
   "sourceDirName": "tutorial-extras",
   "slug": "/tutorial-extras/translate-your-site",
-  "permalink": "/yuexihuachen/docs/tutorial-extras/translate-your-site",
+  "permalink": "/docs/tutorial-extras/translate-your-site",
   "draft": false,
   "unlisted": false,
   "tags": [],
@@ -17,6 +17,6 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Manage Docs Versions",
-    "permalink": "/yuexihuachen/docs/tutorial-extras/manage-docs-versions"
+    "permalink": "/docs/tutorial-extras/manage-docs-versions"
   }
 }
