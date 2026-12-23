@@ -30,5 +30,5 @@
 }
 
 .links {
-    color: #ffffff;
+    color: var(--ifm-hero-text-color);
 }
