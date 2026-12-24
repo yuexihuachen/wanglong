@@ -312,6 +312,14 @@ export default {
         }
       ]
     },
+    "algolia": {
+      "appId": "C5G7NPS268",
+      "apiKey": "725c51361a12ee4b63dc8b947d801699",
+      "indexName": "wanglong",
+      "contextualSearch": true,
+      "searchParameters": {},
+      "searchPagePath": "search"
+    },
     "docs": {
       "versionPersistence": "localStorage",
       "sidebar": {

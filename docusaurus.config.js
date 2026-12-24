@@ -148,12 +148,12 @@ const config = {
       },
       algolia: {
         // The application ID provided by Algolia
-        appId: "DQC64QVI9I",
+        appId: "C5G7NPS268",
 
         // Public API key: it is safe to commit it
-        apiKey: "3139f8c896a0a5b85a8e25f5cc2b0b4e",
+        apiKey: "725c51361a12ee4b63dc8b947d801699",
 
-        indexName: "algolia_movie_sample_dataset",
+        indexName: "wanglong",
 
         // Optional: see doc section below
         contextualSearch: true,
