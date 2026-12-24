@@ -10,60 +10,59 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Wang Long',
-  tagline: '个人技术博客',
-  favicon: 'img/favicon.svg',
+  title: "Wang Long",
+  tagline: "个人技术博客",
+  favicon: "img/favicon.svg",
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
   },
-  
 
   // Set the production url of your site here
-  url: 'https://kongzi.eu.org',
+  url: "https://kongzi.eu.org",
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/',
+  baseUrl: "/",
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'wanglong', // Usually your GitHub org/user name.
-  projectName: 'wanglong', // Usually your repo name.
+  organizationName: "wanglong", // Usually your GitHub org/user name.
+  projectName: "wanglong", // Usually your repo name.
 
-  onBrokenLinks: 'throw',
+  onBrokenLinks: "throw",
 
   // Even if you don't use internationalization, you can use this field to set
   // useful metadata like html lang. For example, if your site is Chinese, you
   // may want to replace "en" with "zh-Hans".
   i18n: {
-    defaultLocale: 'zh-Hans',
-    locales: ['zh-Hans'],
+    defaultLocale: "zh-Hans",
+    locales: ["zh-Hans"],
   },
 
   presets: [
     [
-      'classic',
+      "classic",
       /** @type {import('@docusaurus/preset-classic').Options} */
       ({
         docs: {
-          sidebarPath: './sidebars.js',
+          sidebarPath: "./sidebars.js",
         },
         blog: {
           showReadingTime: true,
           feedOptions: {
-            type: ['rss', 'atom'],
+            type: ["rss", "atom"],
             xslt: true,
           },
           // Useful options to enforce blogging best practices
-          onInlineTags: 'warn',
-          onInlineAuthors: 'warn',
-          onUntruncatedBlogPosts: 'warn',
-          blogSidebarTitle: '所有笔记',
-          blogSidebarCount: 'ALL',
+          onInlineTags: "warn",
+          onInlineAuthors: "warn",
+          onUntruncatedBlogPosts: "warn",
+          blogSidebarTitle: "所有笔记",
+          blogSidebarCount: "ALL",
         },
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: "./src/css/custom.css",
         },
       }),
     ],
@@ -73,33 +72,33 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       // Replace with your project's social card
-      image: 'img/docusaurus-social-card.jpg',
+      image: "img/docusaurus-social-card.jpg",
       colorMode: {
         respectPrefersColorScheme: true,
       },
       navbar: {
-        title: '米糕',
+        title: "米糕",
         logo: {
-          alt: 'Wang Long',
-          src: 'img/200-me.jpg',
+          alt: "Wang Long",
+          src: "img/200-me.jpg",
         },
         items: [
           {
-            type: 'docSidebar',
-            sidebarId: 'tutorialSidebar',
-            position: 'left',
-            label: '文档',
+            type: "docSidebar",
+            sidebarId: "tutorialSidebar",
+            position: "left",
+            label: "文档",
           },
-          {to: '/blog', label: '博客', position: 'left'},
+          { to: "/blog", label: "博客", position: "left" },
           {
-            href: 'https://github.com/yuexihuachen',
-            label: 'GitHub',
-            position: 'right',
+            href: "https://github.com/yuexihuachen",
+            label: "GitHub",
+            position: "right",
           },
         ],
       },
       footer: {
-        style: 'dark',
+        style: "dark",
         // links: [
         //   {
         //     title: 'Docs',
@@ -146,6 +145,20 @@ const config = {
       prism: {
         theme: prismThemes.github,
         darkTheme: prismThemes.dracula,
+      },
+      algolia: {
+        // The application ID provided by Algolia
+        appId: "DQC64QVI9I",
+
+        // Public API key: it is safe to commit it
+        apiKey: "3139f8c896a0a5b85a8e25f5cc2b0b4e",
+
+        indexName: "algolia_movie_sample_dataset",
+
+        // Optional: see doc section below
+        contextualSearch: true,
+
+      
       },
     }),
 };
