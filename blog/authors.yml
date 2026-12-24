@@ -1,3 +1,15 @@
+wanglong:
+  name: Wang Long
+  title: Full-stack Engineer
+  url: https://linkedin.com/in/wanglong
+  image_url: https://kongzi.eu.org/img/200-me.jpg
+  page: true
+  socials:
+    x: yangshunz
+    linkedin: wanglong
+    github: wanglong
+    newsletter: https://www.greatfrontend.com
+
 yangshun:
   name: Yangshun Tay
   title: Ex-Meta Staff Engineer, Co-founder GreatFrontEnd

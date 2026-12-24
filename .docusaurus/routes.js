@@ -54,7 +54,12 @@ export default [
   },
   {
     path: '/blog/authors/all-sebastien-lorber-articles',
-    component: ComponentCreator('/blog/authors/all-sebastien-lorber-articles', 'ec3'),
+    component: ComponentCreator('/blog/authors/all-sebastien-lorber-articles', '088'),
+    exact: true
+  },
+  {
+    path: '/blog/authors/wanglong',
+    component: ComponentCreator('/blog/authors/wanglong', '3ea'),
     exact: true
   },
   {
@@ -85,11 +90,6 @@ export default [
   {
     path: '/blog/tags/docusaurus',
     component: ComponentCreator('/blog/tags/docusaurus', '096'),
-    exact: true
-  },
-  {
-    path: '/blog/tags/facebook',
-    component: ComponentCreator('/blog/tags/facebook', '394'),
     exact: true
   },
   {

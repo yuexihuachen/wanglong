@@ -20,7 +20,7 @@ function HomepageHeader() {
         </Heading>
         <p className="hero__subtitle">{siteConfig.tagline}</p>
         <div className='hero__subtitle'>
-          主要是记录个人对技术的理解和开发过程中遇到的问题，
+          记录个人对技术的理解和开发过程中遇到的问题，
           <Link
             className={styles.links}
             to="/docs/intro">

@@ -7,12 +7,6 @@
   "tags": [
     {
       "inline": false,
-      "label": "Facebook",
-      "permalink": "/blog/tags/facebook",
-      "description": "Facebook tag description"
-    },
-    {
-      "inline": false,
       "label": "Hello",
       "permalink": "/blog/tags/hello",
       "description": "Hello tag description"
@@ -68,7 +62,6 @@
       "yangshun"
     ],
     "tags": [
-      "facebook",
       "hello",
       "docusaurus"
     ]

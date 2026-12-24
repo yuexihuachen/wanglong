@@ -6,7 +6,7 @@
 export default {
   "title": "Wang Long",
   "tagline": "个人技术博客",
-  "favicon": "img/favicon.ico",
+  "favicon": "img/favicon.svg",
   "future": {
     "v4": {
       "removeLegacyPostBuildHeadAttribute": true,
@@ -29,7 +29,7 @@ export default {
       "gitEagerVcs": true
     }
   },
-  "url": "https://github.com",
+  "url": "https://kongzi.eu.org",
   "baseUrl": "/",
   "organizationName": "wanglong",
   "projectName": "wanglong",
@@ -60,7 +60,9 @@ export default {
           },
           "onInlineTags": "warn",
           "onInlineAuthors": "warn",
-          "onUntruncatedBlogPosts": "warn"
+          "onUntruncatedBlogPosts": "warn",
+          "blogSidebarTitle": "所有笔记",
+          "blogSidebarCount": "ALL"
         },
         "theme": {
           "customCss": "./src/css/custom.css"
@@ -86,7 +88,7 @@ export default {
           "type": "docSidebar",
           "sidebarId": "tutorialSidebar",
           "position": "left",
-          "label": "教程"
+          "label": "文档"
         },
         {
           "to": "/blog",
