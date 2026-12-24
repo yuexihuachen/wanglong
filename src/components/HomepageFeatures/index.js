@@ -4,32 +4,29 @@ import styles from './styles.module.css';
 
 const FeatureList = [
   {
-    title: 'Easy to Use',
+    title: '前端工程',
     Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
     description: (
       <>
-        Docusaurus was designed from the ground up to be easily installed and
-        used to get your website up and running quickly.
+        技术选型、统一规范、测试、部署、监控、性能优化、重构，构建可持续的工程体系。
       </>
     ),
   },
   {
-    title: 'Focus on What Matters',
+    title: '后端工程',
     Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
     description: (
       <>
-        Docusaurus lets you focus on your docs, and we&apos;ll do the chores. Go
-        ahead and move your docs into the <code>docs</code> directory.
+        探索需求、建立架构、深入设计。先明确功能与非功能需求及范围，再搭建架构，最后针对高可用、一致性等特性细化。
       </>
     ),
   },
   {
-    title: 'Powered by React',
+    title: '阅读与笔记',
     Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
     description: (
       <>
-        Extend or customize your website layout by reusing React. Docusaurus can
-        be extended while reusing the same header and footer.
+        持续记录阅读、整理方法与个人知识库，看重可回看的理解，而不是收集量。
       </>
     ),
   },
