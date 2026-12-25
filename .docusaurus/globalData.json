@@ -11,58 +11,58 @@
           "mainDocId": "intro",
           "docs": [
             {
+              "id": "angular22/congratulations",
+              "path": "/docs/angular22/congratulations",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "angular22/create-a-blog-post",
+              "path": "/docs/angular22/create-a-blog-post",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "angular22/create-a-document",
+              "path": "/docs/angular22/create-a-document",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "angular22/create-a-page",
+              "path": "/docs/angular22/create-a-page",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "angular22/deploy-your-site",
+              "path": "/docs/angular22/deploy-your-site",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "angular22/markdown-features",
+              "path": "/docs/angular22/markdown-features",
+              "sidebar": "tutorialSidebar"
+            },
+            {
               "id": "intro",
               "path": "/docs/intro",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "tutorial-basics/congratulations",
-              "path": "/docs/tutorial-basics/congratulations",
+              "id": "react19/manage-docs-versions",
+              "path": "/docs/react19/manage-docs-versions",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "tutorial-basics/create-a-blog-post",
-              "path": "/docs/tutorial-basics/create-a-blog-post",
+              "id": "react19/translate-your-site",
+              "path": "/docs/react19/translate-your-site",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "tutorial-basics/create-a-document",
-              "path": "/docs/tutorial-basics/create-a-document",
+              "id": "/category/angular-22",
+              "path": "/docs/category/angular-22",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "tutorial-basics/create-a-page",
-              "path": "/docs/tutorial-basics/create-a-page",
-              "sidebar": "tutorialSidebar"
-            },
-            {
-              "id": "tutorial-basics/deploy-your-site",
-              "path": "/docs/tutorial-basics/deploy-your-site",
-              "sidebar": "tutorialSidebar"
-            },
-            {
-              "id": "tutorial-basics/markdown-features",
-              "path": "/docs/tutorial-basics/markdown-features",
-              "sidebar": "tutorialSidebar"
-            },
-            {
-              "id": "tutorial-extras/manage-docs-versions",
-              "path": "/docs/tutorial-extras/manage-docs-versions",
-              "sidebar": "tutorialSidebar"
-            },
-            {
-              "id": "tutorial-extras/translate-your-site",
-              "path": "/docs/tutorial-extras/translate-your-site",
-              "sidebar": "tutorialSidebar"
-            },
-            {
-              "id": "/category/tutorial---basics",
-              "path": "/docs/category/tutorial---basics",
-              "sidebar": "tutorialSidebar"
-            },
-            {
-              "id": "/category/tutorial---extras",
-              "path": "/docs/category/tutorial---extras",
+              "id": "/category/react-19",
+              "path": "/docs/category/react-19",
               "sidebar": "tutorialSidebar"
             }
           ],

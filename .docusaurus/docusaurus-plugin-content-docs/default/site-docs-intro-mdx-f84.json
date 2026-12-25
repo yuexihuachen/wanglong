@@ -1,6 +1,6 @@
 {
   "id": "intro",
-  "title": "Tutorial Intro",
+  "title": "Javascript Intro",
   "description": "Let's discover Docusaurus in less than 5 minutes.",
   "source": "@site/docs/intro.mdx",
   "sourceDirName": ".",
@@ -16,7 +16,7 @@
   },
   "sidebar": "tutorialSidebar",
   "next": {
-    "title": "Tutorial - Basics",
-    "permalink": "/docs/category/tutorial---basics"
+    "title": "Angular 22",
+    "permalink": "/docs/category/angular-22"
   }
 }

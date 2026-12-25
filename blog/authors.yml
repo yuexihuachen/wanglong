@@ -1,37 +1,36 @@
 wanglong:
   name: Wang Long
   title: Full-stack Engineer
-  url: https://linkedin.com/in/wanglong
+  url: https://www.linkedin.com/in/long-wang-81408b124/
   image_url: https://kongzi.eu.org/img/200-me.jpg
   page: true
   socials:
-    x: yangshunz
-    linkedin: wanglong
-    github: wanglong
-    newsletter: https://www.greatfrontend.com
+    x: longwangapple
+    linkedin: long-wang-81408b124
+    github: yuexihuachen
+    website: https://kongzi.eu.org
+# yangshun:
+#   name: Yangshun Tay
+#   title: Ex-Meta Staff Engineer, Co-founder GreatFrontEnd
+#   url: https://linkedin.com/in/yangshun
+#   image_url: https://github.com/yangshun.png
+#   page: true
+#   socials:
+#     x: yangshunz
+#     linkedin: yangshun
+#     github: yangshun
+#     newsletter: https://www.greatfrontend.com
 
-yangshun:
-  name: Yangshun Tay
-  title: Ex-Meta Staff Engineer, Co-founder GreatFrontEnd
-  url: https://linkedin.com/in/yangshun
-  image_url: https://github.com/yangshun.png
-  page: true
-  socials:
-    x: yangshunz
-    linkedin: yangshun
-    github: yangshun
-    newsletter: https://www.greatfrontend.com
-
-slorber:
-  name: Sébastien Lorber
-  title: Docusaurus maintainer
-  url: https://sebastienlorber.com
-  image_url: https://github.com/slorber.png
-  page:
-    # customize the url of the author page at /blog/authors/<permalink>
-    permalink: '/all-sebastien-lorber-articles'
-  socials:
-    x: sebastienlorber
-    linkedin: sebastienlorber
-    github: slorber
-    newsletter: https://thisweekinreact.com
+# slorber:
+#   name: Sébastien Lorber
+#   title: Docusaurus maintainer
+#   url: https://sebastienlorber.com
+#   image_url: https://github.com/slorber.png
+#   page:
+#     # customize the url of the author page at /blog/authors/<permalink>
+#     permalink: '/all-sebastien-lorber-articles'
+#   socials:
+#     x: sebastienlorber
+#     linkedin: sebastienlorber
+#     github: slorber
+#     newsletter: https://thisweekinreact.com

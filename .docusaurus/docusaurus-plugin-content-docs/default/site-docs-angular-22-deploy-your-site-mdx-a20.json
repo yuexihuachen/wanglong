@@ -1,0 +1,26 @@
+{
+  "id": "Angular-22/deploy-your-site",
+  "title": "Deploy your site",
+  "description": "Docusaurus is a static-site-generator (also called Jamstack).",
+  "source": "@site/docs/Angular-22/deploy-your-site.mdx",
+  "sourceDirName": "Angular-22",
+  "slug": "/Angular-22/deploy-your-site",
+  "permalink": "/docs/Angular-22/deploy-your-site",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Markdown Features",
+    "permalink": "/docs/Angular-22/markdown-features"
+  },
+  "next": {
+    "title": "Congratulations!",
+    "permalink": "/docs/Angular-22/congratulations"
+  }
+}

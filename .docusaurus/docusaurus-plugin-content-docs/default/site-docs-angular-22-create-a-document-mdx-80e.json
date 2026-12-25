@@ -1,0 +1,26 @@
+{
+  "id": "Angular22/create-a-document",
+  "title": "Create a Document",
+  "description": "Documents are groups of pages connected through:",
+  "source": "@site/docs/Angular22/create-a-document.mdx",
+  "sourceDirName": "Angular22",
+  "slug": "/Angular22/create-a-document",
+  "permalink": "/docs/Angular22/create-a-document",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Create a Page",
+    "permalink": "/docs/Angular22/create-a-page"
+  },
+  "next": {
+    "title": "Create a Blog Post",
+    "permalink": "/docs/Angular22/create-a-blog-post"
+  }
+}

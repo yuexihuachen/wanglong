@@ -53,18 +53,8 @@ export default [
     exact: true
   },
   {
-    path: '/blog/authors/all-sebastien-lorber-articles',
-    component: ComponentCreator('/blog/authors/all-sebastien-lorber-articles', '088'),
-    exact: true
-  },
-  {
     path: '/blog/authors/wanglong',
-    component: ComponentCreator('/blog/authors/wanglong', '3ea'),
-    exact: true
-  },
-  {
-    path: '/blog/authors/yangshun',
-    component: ComponentCreator('/blog/authors/yangshun', 'b14'),
+    component: ComponentCreator('/blog/authors/wanglong', '215'),
     exact: true
   },
   {
@@ -119,25 +109,61 @@ export default [
   },
   {
     path: '/docs',
-    component: ComponentCreator('/docs', 'bf1'),
+    component: ComponentCreator('/docs', '46a'),
     routes: [
       {
         path: '/docs',
-        component: ComponentCreator('/docs', '61e'),
+        component: ComponentCreator('/docs', 'ed6'),
         routes: [
           {
             path: '/docs',
-            component: ComponentCreator('/docs', '776'),
+            component: ComponentCreator('/docs', '61c'),
             routes: [
               {
-                path: '/docs/category/tutorial---basics',
-                component: ComponentCreator('/docs/category/tutorial---basics', '20e'),
+                path: '/docs/angular22/congratulations',
+                component: ComponentCreator('/docs/angular22/congratulations', '8e9'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/category/tutorial---extras',
-                component: ComponentCreator('/docs/category/tutorial---extras', '9ad'),
+                path: '/docs/angular22/create-a-blog-post',
+                component: ComponentCreator('/docs/angular22/create-a-blog-post', '2c7'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/angular22/create-a-document',
+                component: ComponentCreator('/docs/angular22/create-a-document', '2d5'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/angular22/create-a-page',
+                component: ComponentCreator('/docs/angular22/create-a-page', 'c2b'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/angular22/deploy-your-site',
+                component: ComponentCreator('/docs/angular22/deploy-your-site', '7d9'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/angular22/markdown-features',
+                component: ComponentCreator('/docs/angular22/markdown-features', 'bb5'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/category/angular-22',
+                component: ComponentCreator('/docs/category/angular-22', '9bc'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/category/react-19',
+                component: ComponentCreator('/docs/category/react-19', '787'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
@@ -148,50 +174,14 @@ export default [
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/tutorial-basics/congratulations',
-                component: ComponentCreator('/docs/tutorial-basics/congratulations', '93d'),
+                path: '/docs/react19/manage-docs-versions',
+                component: ComponentCreator('/docs/react19/manage-docs-versions', 'fa4'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/tutorial-basics/create-a-blog-post',
-                component: ComponentCreator('/docs/tutorial-basics/create-a-blog-post', 'c2a'),
-                exact: true,
-                sidebar: "tutorialSidebar"
-              },
-              {
-                path: '/docs/tutorial-basics/create-a-document',
-                component: ComponentCreator('/docs/tutorial-basics/create-a-document', '920'),
-                exact: true,
-                sidebar: "tutorialSidebar"
-              },
-              {
-                path: '/docs/tutorial-basics/create-a-page',
-                component: ComponentCreator('/docs/tutorial-basics/create-a-page', '539'),
-                exact: true,
-                sidebar: "tutorialSidebar"
-              },
-              {
-                path: '/docs/tutorial-basics/deploy-your-site',
-                component: ComponentCreator('/docs/tutorial-basics/deploy-your-site', 'feb'),
-                exact: true,
-                sidebar: "tutorialSidebar"
-              },
-              {
-                path: '/docs/tutorial-basics/markdown-features',
-                component: ComponentCreator('/docs/tutorial-basics/markdown-features', 'b05'),
-                exact: true,
-                sidebar: "tutorialSidebar"
-              },
-              {
-                path: '/docs/tutorial-extras/manage-docs-versions',
-                component: ComponentCreator('/docs/tutorial-extras/manage-docs-versions', '5a2'),
-                exact: true,
-                sidebar: "tutorialSidebar"
-              },
-              {
-                path: '/docs/tutorial-extras/translate-your-site',
-                component: ComponentCreator('/docs/tutorial-extras/translate-your-site', 'd21'),
+                path: '/docs/react19/translate-your-site',
+                component: ComponentCreator('/docs/react19/translate-your-site', '5e7'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               }
