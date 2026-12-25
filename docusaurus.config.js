@@ -10,7 +10,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: "Mi Gao",
+  title: "Wang Long",
   tagline: "知行合一",
   favicon: "img/favicon.svg",
 
@@ -79,7 +79,7 @@ const config = {
       navbar: {
         title: "米糕",
         logo: {
-          alt: "Mi Gao",
+          alt: "Wang Long",
           src: "img/200-me.jpg",
         },
         items: [
@@ -140,7 +140,7 @@ const config = {
         //     ],
         //   },
         // ],
-        copyright: `Copyright © 2013 ~ ${new Date().getFullYear()} Mi Gao. All rights reserved.`,
+        copyright: `Copyright © 2013 ~ ${new Date().getFullYear()} Wang Long. All rights reserved.`,
       },
       prism: {
         theme: prismThemes.github,
