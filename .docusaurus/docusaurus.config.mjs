@@ -4,8 +4,8 @@
  * Modify the docusaurus.config.js file at your site's root instead.
  */
 export default {
-  "title": "Wang Long",
-  "tagline": "个人技术博客",
+  "title": "Mi Gao",
+  "tagline": "知行合一",
   "favicon": "img/favicon.svg",
   "future": {
     "v4": {
@@ -80,7 +80,7 @@ export default {
     "navbar": {
       "title": "米糕",
       "logo": {
-        "alt": "Wang Long",
+        "alt": "Mi Gao",
         "src": "img/200-me.jpg"
       },
       "items": [
@@ -105,7 +105,7 @@ export default {
     },
     "footer": {
       "style": "dark",
-      "copyright": "Copyright © 2013 ~ 2026 Wang Long. All rights reserved.",
+      "copyright": "Copyright © 2013 ~ 2026 Mi Gao. All rights reserved.",
       "links": []
     },
     "prism": {
