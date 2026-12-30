@@ -18,5 +18,9 @@
   "previous": {
     "title": "Manage Docs Versions",
     "permalink": "/docs/react19/manage-docs-versions"
+  },
+  "next": {
+    "title": "Vue 3",
+    "permalink": "/docs/category/vue-3"
   }
 }

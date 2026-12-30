@@ -1,0 +1,26 @@
+{
+  "id": "javascript/promise",
+  "title": "Promise",
+  "description": "Add Markdown or React files to src/pages to create a standalone page:",
+  "source": "@site/docs/javascript/promise.mdx",
+  "sourceDirName": "javascript",
+  "slug": "/javascript/promise",
+  "permalink": "/docs/javascript/promise",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "JavaScript",
+    "permalink": "/docs/category/javascript"
+  },
+  "next": {
+    "title": "React 19",
+    "permalink": "/docs/category/react-19"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "vue3/promise",
+  "title": "Promise",
+  "description": "Add Markdown or React files to src/pages to create a standalone page:",
+  "source": "@site/docs/vue3/promise.mdx",
+  "sourceDirName": "vue3",
+  "slug": "/vue3/promise",
+  "permalink": "/docs/vue3/promise",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Vue 3",
+    "permalink": "/docs/category/vue-3"
+  },
+  "next": {
+    "title": "Angular 22",
+    "permalink": "/docs/category/angular-22"
+  }
+}

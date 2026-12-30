@@ -1,0 +1,26 @@
+{
+  "id": "express copy/promise",
+  "title": "Promise",
+  "description": "Add Markdown or React files to src/pages to create a standalone page:",
+  "source": "@site/docs/express copy/promise.mdx",
+  "sourceDirName": "express copy",
+  "slug": "/express copy/promise",
+  "permalink": "/docs/express copy/promise",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Express",
+    "permalink": "/docs/category/express-1"
+  },
+  "next": {
+    "title": "Javascript Intro",
+    "permalink": "/docs/intro"
+  }
+}

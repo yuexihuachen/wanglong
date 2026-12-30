@@ -16,11 +16,11 @@
   },
   "sidebar": "tutorialSidebar",
   "previous": {
-    "title": "Deploy your site",
-    "permalink": "/docs/angular22/deploy-your-site"
+    "title": "深入了解NgRx 22的优势",
+    "permalink": "/docs/angular22/2026-12-20-angular-ngrx/"
   },
   "next": {
-    "title": "React 19",
-    "permalink": "/docs/category/react-19"
+    "title": "Express",
+    "permalink": "/docs/category/express"
   }
 }

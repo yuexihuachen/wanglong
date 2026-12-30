@@ -273,18 +273,22 @@
       "plugin": "plugin---searchc-14-0ea"
     }
   },
-  "/docs-46a": {
+  "/docs-492": {
     "__comp": "__comp---theme-docs-root-5-e-9-0b6",
     "__context": {
       "plugin": "plugin---docsaba-d7c"
     }
   },
-  "/docs-ed6": {
+  "/docs-4eb": {
     "__comp": "__comp---theme-doc-version-roota-7-b-5de",
     "__props": "__props---docs-005-788"
   },
-  "/docs-61c": {
+  "/docs-5dd": {
     "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/docs/angular22/2026-12-20-angular-ngrx/-d05": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-angular-22-2026-12-20-angular-ngrx-e-32-85c"
   },
   "/docs/angular22/congratulations-8e9": {
     "__comp": "__comp---theme-doc-item-178-a40",
@@ -314,13 +318,65 @@
     "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
     "__props": "__props---docs-category-angular-22-c-62-de2"
   },
+  "/docs/category/express-f6f": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-express-7-b-4-7c3"
+  },
+  "/docs/category/hono-523": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-hono-00-d-5b9"
+  },
+  "/docs/category/javascript-59a": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-javascriptf-63-c6b"
+  },
+  "/docs/category/koa-59f": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-koab-0-a-84e"
+  },
+  "/docs/category/linux-d2f": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-linuxdde-1da"
+  },
+  "/docs/category/nestjs-69b": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-nestjsac-3-084"
+  },
   "/docs/category/react-19-787": {
     "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
     "__props": "__props---docs-category-react-19134-6f5"
   },
+  "/docs/category/vue-3-3cb": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-vue-30-e-9-758"
+  },
+  "/docs/express/promise-bc5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-express-promise-5-fc-b84"
+  },
+  "/docs/honojs/promise-015": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-honojs-promised-34-568"
+  },
   "/docs/intro-89a": {
     "__comp": "__comp---theme-doc-item-178-a40",
     "content": "content---docs-introf-84-2b4"
+  },
+  "/docs/javascript/promise-b3b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-javascript-promise-4-b-4-dd1"
+  },
+  "/docs/koa/promise-b96": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-koa-promiseecd-67d"
+  },
+  "/docs/linux/promise-0d1": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-linux-promisef-92-562"
+  },
+  "/docs/nestjs/promise-64e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-nestjs-promisefb-2-2ff"
   },
   "/docs/react19/manage-docs-versions-fa4": {
     "__comp": "__comp---theme-doc-item-178-a40",
@@ -329,6 +385,10 @@
   "/docs/react19/translate-your-site-5e7": {
     "__comp": "__comp---theme-doc-item-178-a40",
     "content": "content---docs-react-19-translate-your-site-0-d-0-08e"
+  },
+  "/docs/vue3/promise-2d6": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-vue-3-promise-62-b-6ba"
   },
   "/-2e1": {
     "__comp": "__comp---site-src-pages-index-jsc-4-f-f99",

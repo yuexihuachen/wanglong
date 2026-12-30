@@ -124,16 +124,22 @@ export default [
   },
   {
     path: '/docs',
-    component: ComponentCreator('/docs', '46a'),
+    component: ComponentCreator('/docs', '492'),
     routes: [
       {
         path: '/docs',
-        component: ComponentCreator('/docs', 'ed6'),
+        component: ComponentCreator('/docs', '4eb'),
         routes: [
           {
             path: '/docs',
-            component: ComponentCreator('/docs', '61c'),
+            component: ComponentCreator('/docs', '5dd'),
             routes: [
+              {
+                path: '/docs/angular22/2026-12-20-angular-ngrx/',
+                component: ComponentCreator('/docs/angular22/2026-12-20-angular-ngrx/', 'd05'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
               {
                 path: '/docs/angular22/congratulations',
                 component: ComponentCreator('/docs/angular22/congratulations', '8e9'),
@@ -177,14 +183,92 @@ export default [
                 sidebar: "tutorialSidebar"
               },
               {
+                path: '/docs/category/express',
+                component: ComponentCreator('/docs/category/express', 'f6f'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/category/hono',
+                component: ComponentCreator('/docs/category/hono', '523'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/category/javascript',
+                component: ComponentCreator('/docs/category/javascript', '59a'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/category/koa',
+                component: ComponentCreator('/docs/category/koa', '59f'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/category/linux',
+                component: ComponentCreator('/docs/category/linux', 'd2f'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/category/nestjs',
+                component: ComponentCreator('/docs/category/nestjs', '69b'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
                 path: '/docs/category/react-19',
                 component: ComponentCreator('/docs/category/react-19', '787'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
+                path: '/docs/category/vue-3',
+                component: ComponentCreator('/docs/category/vue-3', '3cb'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/express/promise',
+                component: ComponentCreator('/docs/express/promise', 'bc5'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/honojs/promise',
+                component: ComponentCreator('/docs/honojs/promise', '015'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
                 path: '/docs/intro',
                 component: ComponentCreator('/docs/intro', '89a'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/javascript/promise',
+                component: ComponentCreator('/docs/javascript/promise', 'b3b'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/koa/promise',
+                component: ComponentCreator('/docs/koa/promise', 'b96'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/linux/promise',
+                component: ComponentCreator('/docs/linux/promise', '0d1'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/nestjs/promise',
+                component: ComponentCreator('/docs/nestjs/promise', '64e'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
@@ -197,6 +281,12 @@ export default [
               {
                 path: '/docs/react19/translate-your-site',
                 component: ComponentCreator('/docs/react19/translate-your-site', '5e7'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/vue3/promise',
+                component: ComponentCreator('/docs/vue3/promise', '2d6'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               }

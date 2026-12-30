@@ -1,0 +1,26 @@
+{
+  "id": "nestjs/promise",
+  "title": "介绍入口",
+  "description": "Add Markdown or React files to src/pages to create a standalone page:",
+  "source": "@site/docs/nestjs/promise.mdx",
+  "sourceDirName": "nestjs",
+  "slug": "/nestjs/promise",
+  "permalink": "/docs/nestjs/promise",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "NestJS",
+    "permalink": "/docs/category/nestjs"
+  },
+  "next": {
+    "title": "Hono",
+    "permalink": "/docs/category/hono"
+  }
+}

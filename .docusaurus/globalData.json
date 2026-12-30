@@ -8,8 +8,13 @@
           "label": "Next",
           "isLast": true,
           "path": "/docs",
-          "mainDocId": "intro",
+          "mainDocId": "javascript/promise",
           "docs": [
+            {
+              "id": "angular22/2026-12-20-angular-ngrx/index",
+              "path": "/docs/angular22/2026-12-20-angular-ngrx/",
+              "sidebar": "tutorialSidebar"
+            },
             {
               "id": "angular22/congratulations",
               "path": "/docs/angular22/congratulations",
@@ -41,8 +46,38 @@
               "sidebar": "tutorialSidebar"
             },
             {
+              "id": "express/promise",
+              "path": "/docs/express/promise",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "honojs/promise",
+              "path": "/docs/honojs/promise",
+              "sidebar": "tutorialSidebar"
+            },
+            {
               "id": "intro",
               "path": "/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "javascript/promise",
+              "path": "/docs/javascript/promise",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "koa/promise",
+              "path": "/docs/koa/promise",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "linux/promise",
+              "path": "/docs/linux/promise",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "nestjs/promise",
+              "path": "/docs/nestjs/promise",
               "sidebar": "tutorialSidebar"
             },
             {
@@ -56,13 +91,53 @@
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "/category/angular-22",
-              "path": "/docs/category/angular-22",
+              "id": "vue3/promise",
+              "path": "/docs/vue3/promise",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/javascript",
+              "path": "/docs/category/javascript",
               "sidebar": "tutorialSidebar"
             },
             {
               "id": "/category/react-19",
               "path": "/docs/category/react-19",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/vue-3",
+              "path": "/docs/category/vue-3",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/angular-22",
+              "path": "/docs/category/angular-22",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/express",
+              "path": "/docs/category/express",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/koa",
+              "path": "/docs/category/koa",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/nestjs",
+              "path": "/docs/category/nestjs",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/hono",
+              "path": "/docs/category/hono",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/linux",
+              "path": "/docs/category/linux",
               "sidebar": "tutorialSidebar"
             }
           ],
@@ -70,8 +145,8 @@
           "sidebars": {
             "tutorialSidebar": {
               "link": {
-                "path": "/docs/intro",
-                "label": "intro"
+                "path": "/docs/category/javascript",
+                "label": "JavaScript"
               }
             }
           }
