@@ -39,7 +39,7 @@ export default [
   },
   {
     path: '/blog',
-    component: ComponentCreator('/blog', 'e21'),
+    component: ComponentCreator('/blog', '609'),
     exact: true
   },
   {
@@ -54,7 +54,17 @@ export default [
   },
   {
     path: '/blog/authors/wanglong',
-    component: ComponentCreator('/blog/authors/wanglong', '215'),
+    component: ComponentCreator('/blog/authors/wanglong', '355'),
+    exact: true
+  },
+  {
+    path: '/blog/browser-multi-process',
+    component: ComponentCreator('/blog/browser-multi-process', '547'),
+    exact: true
+  },
+  {
+    path: '/blog/browser-render',
+    component: ComponentCreator('/blog/browser-render', 'd55'),
     exact: true
   },
   {
@@ -75,6 +85,11 @@ export default [
   {
     path: '/blog/tags',
     component: ComponentCreator('/blog/tags', '287'),
+    exact: true
+  },
+  {
+    path: '/blog/tags/browser',
+    component: ComponentCreator('/blog/tags/browser', 'b16'),
     exact: true
   },
   {

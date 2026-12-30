@@ -1,0 +1,54 @@
+{
+  "permalink": "/blog/browser-render",
+  "source": "@site/blog/2025-10-07-浏览器渲染/index.mdx",
+  "title": "浏览器渲染",
+  "description": "你有没有想过：你在地址栏敲下回车，浏览器拿到一堆密密麻麻的HTML、CSS 和JS代码后，是怎么在几毫秒内把它们变成我们眼前网页的？",
+  "date": "2025-10-07T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": false,
+      "label": "浏览器",
+      "permalink": "/blog/tags/browser",
+      "description": "浏览器多进程架构"
+    }
+  ],
+  "readingTime": 3.42,
+  "hasTruncateMarker": false,
+  "authors": [
+    {
+      "name": "Wang Long",
+      "title": "Full-stack Engineer",
+      "url": "https://www.linkedin.com/in/long-wang-81408b124/",
+      "page": {
+        "permalink": "/blog/authors/wanglong"
+      },
+      "socials": {
+        "x": "https://x.com/longwangapple",
+        "linkedin": "https://www.linkedin.com/in/long-wang-81408b124/",
+        "github": "https://github.com/yuexihuachen",
+        "website": "https://kongzi.eu.org"
+      },
+      "imageURL": "https://kongzi.eu.org/img/200-me.jpg",
+      "key": "wanglong"
+    }
+  ],
+  "frontMatter": {
+    "slug": "browser-render",
+    "title": "浏览器渲染",
+    "authors": [
+      "wanglong"
+    ],
+    "tags": [
+      "browser"
+    ]
+  },
+  "unlisted": false,
+  "prevItem": {
+    "title": "浏览器多进程架构",
+    "permalink": "/blog/browser-multi-process"
+  },
+  "nextItem": {
+    "title": "Welcome",
+    "permalink": "/blog/welcome"
+  }
+}

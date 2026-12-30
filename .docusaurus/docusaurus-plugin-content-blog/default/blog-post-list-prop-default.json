@@ -2,6 +2,18 @@
   "title": "所有笔记",
   "items": [
     {
+      "title": "浏览器多进程架构",
+      "permalink": "/blog/browser-multi-process",
+      "unlisted": false,
+      "date": "2026-12-27T00:00:00.000Z"
+    },
+    {
+      "title": "浏览器渲染",
+      "permalink": "/blog/browser-render",
+      "unlisted": false,
+      "date": "2025-10-07T00:00:00.000Z"
+    },
+    {
       "title": "Welcome",
       "permalink": "/blog/welcome",
       "unlisted": false,

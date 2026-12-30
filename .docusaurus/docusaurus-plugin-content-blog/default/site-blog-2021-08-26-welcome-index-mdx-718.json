@@ -22,7 +22,7 @@
   "hasTruncateMarker": true,
   "authors": [
     {
-      "name": "Mi Gao",
+      "name": "Wang Long",
       "title": "Full-stack Engineer",
       "url": "https://www.linkedin.com/in/long-wang-81408b124/",
       "page": {
@@ -50,6 +50,10 @@
     ]
   },
   "unlisted": false,
+  "prevItem": {
+    "title": "浏览器渲染",
+    "permalink": "/blog/browser-render"
+  },
   "nextItem": {
     "title": "MDX Blog Post",
     "permalink": "/blog/mdx-blog-post"

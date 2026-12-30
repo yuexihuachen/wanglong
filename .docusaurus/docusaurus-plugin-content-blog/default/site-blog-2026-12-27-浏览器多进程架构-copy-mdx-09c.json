@@ -1,0 +1,50 @@
+{
+  "permalink": "/blog/browser-multi-process",
+  "source": "@site/blog/2026-12-27-浏览器多进程架构 copy.mdx",
+  "title": "浏览器多进程架构",
+  "description": "在之前的浏览器中，如果开了十几个标签页，其中一个标签页卡死了，其他都不能用，现在的浏览器遇到这个问题，关掉卡死的标签页，其他页面照样能用。",
+  "date": "2026-12-27T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": false,
+      "label": "浏览器",
+      "permalink": "/blog/tags/browser",
+      "description": "浏览器多进程架构"
+    }
+  ],
+  "readingTime": 2.93,
+  "hasTruncateMarker": false,
+  "authors": [
+    {
+      "name": "Wang Long",
+      "title": "Full-stack Engineer",
+      "url": "https://www.linkedin.com/in/long-wang-81408b124/",
+      "page": {
+        "permalink": "/blog/authors/wanglong"
+      },
+      "socials": {
+        "x": "https://x.com/longwangapple",
+        "linkedin": "https://www.linkedin.com/in/long-wang-81408b124/",
+        "github": "https://github.com/yuexihuachen",
+        "website": "https://kongzi.eu.org"
+      },
+      "imageURL": "https://kongzi.eu.org/img/200-me.jpg",
+      "key": "wanglong"
+    }
+  ],
+  "frontMatter": {
+    "slug": "browser-multi-process",
+    "title": "浏览器多进程架构",
+    "authors": [
+      "wanglong"
+    ],
+    "tags": [
+      "browser"
+    ]
+  },
+  "unlisted": false,
+  "nextItem": {
+    "title": "浏览器渲染",
+    "permalink": "/blog/browser-render"
+  }
+}
