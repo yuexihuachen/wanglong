@@ -42,6 +42,16 @@ export default {
     "path": "i18n",
     "localeConfigs": {}
   },
+  "headTags": [
+    {
+      "tagName": "meta",
+      "attributes": {
+        "name": "algolia-site-verification",
+        "content": "2C5C983C0F7E1528"
+      },
+      "customElement": false
+    }
+  ],
   "presets": [
     [
       "classic",
@@ -105,7 +115,7 @@ export default {
     },
     "footer": {
       "style": "dark",
-      "copyright": "Copyright © 2013 ~ 2026 Wang Long. All rights reserved.",
+      "copyright": "Copyright © 2013 ~ 2027 Wang Long. All rights reserved.",
       "links": []
     },
     "prism": {
@@ -352,7 +362,6 @@ export default {
   "plugins": [],
   "themes": [],
   "scripts": [],
-  "headTags": [],
   "stylesheets": [],
   "clientModules": [],
   "titleDelimiter": "|",
